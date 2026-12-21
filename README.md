@@ -42,6 +42,9 @@ Experienced Software Engineer and IT Graduate from the University of Ibb, passio
 
 ### 📁 Featured Projects
 
+- **Web Templates Marketplace (Multi-Vendor E-Commerce Platform)**
+  - *A full-featured Laravel marketplace for buying and selling web templates. Includes developer portfolios & rating systems, verified buyer reviews & nested comments, real-time Messenger-like chat (supporting videos, images, and PDFs), advanced search/filtering, full database-table CRUD admin panels, and technical support oversight for financial transactions and template approvals.*
+
 - **CABS (Comprehensive Accounting & Balances System)**
   - *A comprehensive Windows-based ERP & Accounting desktop system built with C# and SQL Server featuring inventory management, sales, automated journal entries, barcode integration, and HR payroll.*
   
